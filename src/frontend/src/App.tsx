@@ -724,6 +724,224 @@ function CartDrawer({
   );
 }
 
+// ===== CELEBRITY AMBASSADOR AD SECTION =====
+function CelebrityAdSection() {
+  return (
+    <section
+      data-ocid="celebrity_ad.section"
+      className="relative overflow-hidden py-16 md:py-24"
+      style={{
+        background:
+          "linear-gradient(135deg, oklch(0.18 0.05 50) 0%, oklch(0.28 0.08 42) 30%, oklch(0.38 0.11 48) 60%, oklch(0.22 0.06 52) 100%)",
+      }}
+    >
+      {/* Decorative mandala patterns */}
+      <div
+        className="absolute top-0 right-0 w-80 h-80 opacity-5 pointer-events-none"
+        style={{
+          background:
+            "radial-gradient(circle, oklch(0.78 0.14 65) 0%, transparent 70%)",
+          borderRadius: "50%",
+          transform: "translate(30%, -30%)",
+        }}
+      />
+      <div
+        className="absolute bottom-0 left-0 w-64 h-64 opacity-5 pointer-events-none"
+        style={{
+          background:
+            "radial-gradient(circle, oklch(0.78 0.14 65) 0%, transparent 70%)",
+          borderRadius: "50%",
+          transform: "translate(-30%, 30%)",
+        }}
+      />
+
+      {/* Top gold border */}
+      <div
+        className="absolute top-0 left-0 right-0 h-1"
+        style={{
+          background:
+            "linear-gradient(90deg, oklch(0.78 0.14 65), oklch(0.65 0.18 55), oklch(0.78 0.14 65))",
+        }}
+      />
+      {/* Bottom gold border */}
+      <div
+        className="absolute bottom-0 left-0 right-0 h-1"
+        style={{
+          background:
+            "linear-gradient(90deg, oklch(0.78 0.14 65), oklch(0.65 0.18 55), oklch(0.78 0.14 65))",
+        }}
+      />
+
+      <div className="container mx-auto px-4 relative z-10">
+        <div className="flex flex-col md:flex-row items-center gap-10 md:gap-16 max-w-5xl mx-auto">
+          {/* Celebrity Image */}
+          <motion.div
+            className="flex-shrink-0 flex flex-col items-center"
+            initial={{ opacity: 0, x: -60 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8, ease: "easeOut" }}
+          >
+            <div
+              className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden"
+              style={{
+                border: "4px solid oklch(0.78 0.14 65)",
+                boxShadow:
+                  "0 0 0 8px oklch(0.78 0.14 65 / 0.15), 0 20px 60px oklch(0 0 0 / 0.4)",
+              }}
+            >
+              <img
+                src="/assets/generated/celebrity-ad-banner.dim_800x500.jpg"
+                alt="Pankaj Tripathi — Brand Ambassador, Gharana Soaps"
+                className="w-full h-full object-cover object-center"
+              />
+              {/* Warm glow overlay */}
+              <div
+                className="absolute inset-0 pointer-events-none"
+                style={{
+                  background:
+                    "radial-gradient(ellipse at bottom, oklch(0.55 0.14 42 / 0.25) 0%, transparent 60%)",
+                }}
+              />
+            </div>
+
+            {/* Gold ring decoration */}
+            <div
+              className="mt-4 w-16 h-0.5 rounded-full"
+              style={{ backgroundColor: "oklch(0.78 0.14 65)" }}
+            />
+          </motion.div>
+
+          {/* Ad Copy */}
+          <motion.div
+            className="flex-1 text-center md:text-left"
+            initial={{ opacity: 0, x: 60 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8, ease: "easeOut", delay: 0.15 }}
+          >
+            {/* Badge */}
+            <motion.div
+              className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-bold tracking-widest uppercase mb-5"
+              style={{
+                backgroundColor: "oklch(0.78 0.14 65 / 0.15)",
+                border: "1px solid oklch(0.78 0.14 65 / 0.4)",
+                color: "oklch(0.78 0.14 65)",
+              }}
+              initial={{ opacity: 0, y: -10 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: 0.3 }}
+            >
+              <span
+                className="w-1.5 h-1.5 rounded-full"
+                style={{ backgroundColor: "oklch(0.78 0.14 65)" }}
+              />
+              Brand Ambassador
+              <span
+                className="w-1.5 h-1.5 rounded-full"
+                style={{ backgroundColor: "oklch(0.78 0.14 65)" }}
+              />
+            </motion.div>
+
+            {/* Hindi Quote */}
+            <motion.h2
+              className="font-display text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-3"
+              style={{ color: "oklch(0.975 0.015 75)" }}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6, delay: 0.4 }}
+            >
+              घर जैसी शुद्धता,
+              <br />
+              <span style={{ color: "oklch(0.78 0.14 65)" }}>हर रोज़</span>
+            </motion.h2>
+
+            {/* English Translation */}
+            <motion.p
+              className="text-base md:text-lg font-medium italic mb-5"
+              style={{ color: "oklch(0.78 0.10 65)" }}
+              initial={{ opacity: 0 }}
+              whileInView={{ opacity: 1 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: 0.5 }}
+            >
+              "Purity like home, every day."
+            </motion.p>
+
+            {/* Separator */}
+            <div
+              className="w-16 h-0.5 rounded-full mb-5 mx-auto md:mx-0"
+              style={{ backgroundColor: "oklch(0.78 0.14 65 / 0.5)" }}
+            />
+
+            {/* Description */}
+            <motion.p
+              className="text-sm md:text-base leading-relaxed mb-6 max-w-lg"
+              style={{ color: "oklch(0.82 0.04 65)" }}
+              initial={{ opacity: 0, y: 10 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: 0.55 }}
+            >
+              Pankaj Tripathi, beloved by millions, trusts Gharana Soaps for his
+              family. Pure, natural, and made with the same love you give your
+              home.
+            </motion.p>
+
+            {/* Name Badge */}
+            <motion.div
+              className="flex items-center gap-3 mb-8 justify-center md:justify-start"
+              initial={{ opacity: 0 }}
+              whileInView={{ opacity: 1 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: 0.65 }}
+            >
+              <div
+                className="w-8 h-0.5"
+                style={{ backgroundColor: "oklch(0.78 0.14 65)" }}
+              />
+              <p
+                className="text-xs md:text-sm font-semibold tracking-wide"
+                style={{ color: "oklch(0.78 0.14 65)" }}
+              >
+                — Pankaj Tripathi, Brand Ambassador, Gharana Soaps™
+              </p>
+            </motion.div>
+
+            {/* CTA Button */}
+            <motion.div
+              initial={{ opacity: 0, y: 10 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: 0.75 }}
+            >
+              <Button
+                data-ocid="celebrity_ad.primary_button"
+                size="lg"
+                className="px-10 py-4 text-base font-bold rounded-full transition-all hover:-translate-y-1"
+                style={{
+                  backgroundColor: "oklch(0.78 0.14 65)",
+                  color: "oklch(0.18 0.05 50)",
+                  boxShadow: "0 8px 32px oklch(0.78 0.14 65 / 0.35)",
+                }}
+                onClick={() =>
+                  document
+                    .getElementById("products")
+                    ?.scrollIntoView({ behavior: "smooth" })
+                }
+              >
+                Shop Now ✨
+              </Button>
+            </motion.div>
+          </motion.div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 // ===== MAIN APP =====
 export default function App() {
   const [announcementVisible, setAnnouncementVisible] = useState(true);
@@ -1038,6 +1256,9 @@ export default function App() {
           </svg>
         </div>
       </section>
+
+      {/* ===== CELEBRITY AMBASSADOR AD ===== */}
+      <CelebrityAdSection />
 
       {/* ===== PRODUCTS SECTION ===== */}
       <section id="products" className="py-20 bg-background">
