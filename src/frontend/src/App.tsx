@@ -1744,18 +1744,13 @@ export default function App() {
               © {new Date().getFullYear()} Gharana Soaps™. All Rights Reserved.
             </p>
             <p>
-              Built with{" "}
-              <Heart className="w-3.5 h-3.5 inline text-red-400 fill-red-400" />{" "}
-              using{" "}
-              <a
-                href={`https://caffeine.ai?utm_source=caffeine-footer&utm_medium=referral&utm_content=${encodeURIComponent(window.location.hostname)}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="underline hover:opacity-80"
-                style={{ color: "oklch(0.72 0.04 65)" }}
+              Founded by{" "}
+              <span
+                className="font-semibold"
+                style={{ color: "oklch(0.78 0.14 65)" }}
               >
-                caffeine.ai
-              </a>
+                Yash Jaiswal
+              </span>
             </p>
           </div>
         </div>
