@@ -1,24 +1,21 @@
 # Gharana Soaps
 
 ## Current State
-A full website for Gharana Soaps with hero section, products grid (6 products with cart), Coming Soon section (Blinkit/Zepto), Why Choose Us section, customer reviews, AI chatbot widget, and a footer with No Return Policy.
+Full website with product catalog, cart, Cash on Delivery checkout, celebrity ad section, coming soon cards for Blinkit and Zepto, and an AI chatbot.
 
 ## Requested Changes (Diff)
 
 ### Add
-- A celebrity brand ambassador advertisement section featuring a Pankaj Tripathi-style actor
-- The section should appear between the hero section and the products section (or between products and Coming Soon) for maximum visibility/traffic impact
-- The ad banner shows the celebrity holding a Gharana soap, with a bold endorsement quote in Hindi/English
-- A "Brand Ambassador" label, the celebrity's name, and a call-to-action button to scroll to products
+- "Online Payment Coming Soon" notice in the checkout dialog — shown alongside the Cash on Delivery payment method block, so customers know online payment is upcoming.
+- A small "Online Payment Coming Soon" badge visible in the cart drawer footer as well.
 
 ### Modify
-- App.tsx to insert the new celebrity ad section
+- CheckoutDialog: add a secondary info card below or alongside the COD block indicating online payment is coming soon.
+- CartDrawer footer: add a small badge/chip next to the "Cash on Delivery only" line hinting online payments are coming.
 
 ### Remove
-- Nothing
+- Nothing removed.
 
 ## Implementation Plan
-1. Add a `CelebrityAdSection` component in App.tsx using the generated image `/assets/generated/celebrity-ad-banner.dim_800x500.jpg`
-2. Place the section between hero and products sections
-3. Include bold quote, name badge, and a CTA button
-4. Apply deterministic `data-ocid` markers to the section and CTA
+1. In `CheckoutDialog`, add a styled info row after the COD payment block showing a "💳 Online Payment — Coming Soon" notice with appropriate muted styling.
+2. In `CartDrawer` footer, update the COD note line to also show a small "Online payment coming soon" label.

@@ -449,6 +449,44 @@ function CheckoutDialog({
                     ✓ Only Option
                   </Badge>
                 </div>
+                {/* Online Payment Coming Soon */}
+                <div
+                  className="flex items-center gap-3 p-3 rounded-xl border border-dashed"
+                  style={{
+                    borderColor: "oklch(0.70 0.10 260)",
+                    backgroundColor: "oklch(0.96 0.02 260)",
+                  }}
+                >
+                  <div
+                    className="w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0 text-base"
+                    style={{ backgroundColor: "oklch(0.88 0.06 260)" }}
+                  >
+                    💳
+                  </div>
+                  <div className="flex-1">
+                    <p
+                      className="font-semibold text-xs"
+                      style={{ color: "oklch(0.38 0.10 260)" }}
+                    >
+                      Online Payment
+                    </p>
+                    <p
+                      className="text-xs"
+                      style={{ color: "oklch(0.52 0.08 260)" }}
+                    >
+                      UPI, Cards & more — coming soon!
+                    </p>
+                  </div>
+                  <span
+                    className="text-xs font-bold px-2 py-0.5 rounded-full"
+                    style={{
+                      backgroundColor: "oklch(0.80 0.10 260)",
+                      color: "oklch(0.28 0.10 260)",
+                    }}
+                  >
+                    Coming Soon
+                  </span>
+                </div>
               </div>
 
               {/* Order Total */}
@@ -673,12 +711,23 @@ function CartDrawer({
           {cartItems.length > 0 && (
             <div className="px-6 py-4 border-t border-border space-y-3">
               {/* Cash on delivery note */}
-              <div className="flex items-center gap-2 text-xs text-muted-foreground">
-                <Truck
-                  className="w-3.5 h-3.5"
-                  style={{ color: "oklch(0.55 0.14 42)" }}
-                />
-                <span>Cash on Delivery only</span>
+              <div className="flex items-center justify-between gap-2">
+                <div className="flex items-center gap-2 text-xs text-muted-foreground">
+                  <Truck
+                    className="w-3.5 h-3.5"
+                    style={{ color: "oklch(0.55 0.14 42)" }}
+                  />
+                  <span>Cash on Delivery only</span>
+                </div>
+                <span
+                  className="text-xs font-semibold px-2 py-0.5 rounded-full flex items-center gap-1"
+                  style={{
+                    backgroundColor: "oklch(0.92 0.04 260)",
+                    color: "oklch(0.40 0.10 260)",
+                  }}
+                >
+                  💳 Online payment coming soon
+                </span>
               </div>
 
               <div className="flex justify-between items-center">
